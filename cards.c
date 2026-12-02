@@ -3,6 +3,7 @@
 #include <time.h>
 #include "cards.h"
 
+//Create and fill the deck
 void initializeDeck(Card deck[])
 {
 	int ranks[] = {7,8,9,10,11,12,13,14};
@@ -20,6 +21,7 @@ void initializeDeck(Card deck[])
 	}
 }
 
+//Shuffle the deck rendomly
 void shuffleDeck(Card deck[])
 {
 	Card temp;
@@ -34,6 +36,7 @@ void shuffleDeck(Card deck[])
 	}
 }
 
+//Return suit name as a string
 const char *getSuitName(Suit suit)
 {
 	switch (suit)
@@ -45,7 +48,7 @@ const char *getSuitName(Suit suit)
                 default: return "Unknown";
         }
 }
-
+//Return rank name as a string
 const char *getRankName(int rank)
 {
 	switch (rank)
@@ -62,7 +65,7 @@ const char *getRankName(int rank)
 		}
 	}
 }
-
+//Display a card
 void printCard(Card card)
 {
         printf("%s of %s",getRankName(card.rank),getSuitName(card.suit));
