@@ -3,7 +3,7 @@
 
 #include "cards.h"
 
-#define NUM_PLAYERS 4
+#define PLAYER_COUNT 4
 
 //Players information
 typedef struct
