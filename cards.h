@@ -5,7 +5,7 @@
 #define HAND_SIZE 8
 
 //Number of cards per player
-#define DESK_SIZE 32
+#define DECK_SIZE 32
 
 //card suit
 typedef enum
