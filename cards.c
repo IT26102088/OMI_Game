@@ -26,7 +26,7 @@ void shuffleDeck(Card deck[])
 {
 	Card temp;
 
-	for (int i = DESK_SIZE - 1; i > 0; i--)
+	for (int i = DECK_SIZE - 1; i > 0; i--)
 	{
 		int j = rand() % (i + 1);
 
